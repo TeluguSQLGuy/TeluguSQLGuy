@@ -13,7 +13,7 @@ I create practical tutorials on **SQL, Snowflake, and Data Engineering in Telugu
 
 ## 📚 What You'll Find Here
 
-- **LeetCode SQL:** Solutions and step-by-step explanations.
+- **LeetCode SQL:** Solutions and step-by-step explanations. https://github.com/TeluguSQLGuy/Leetcode
 - **StrataScratch:** Real-world SQL challenges and solutions.
 - **SQL Interview Prep:** Practical problems, tricky concepts, and query patterns.
 - **Snowflake:** SQL, architecture, and performance optimization.
