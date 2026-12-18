@@ -1,33 +1,30 @@
-# Hi there, I'm TeluguSQLGuy (తెలుగుSQLGuy) 👋
+# TeluguSQLGuy (తెలుగుSQLGuy) 👋
 
-Welcome to the official GitHub hub for **TeluguSQLGuy**! I create practical, easy-to-understand tutorials on **SQL, Snowflake, and Data Engineering in Telugu** to help students and IT professionals crack technical interviews.
+**Learn SQL. Master Snowflake. Grow in Data Engineering.**
 
----
+Welcome! I create practical tutorials on **SQL, Snowflake, and Data Engineering in Telugu + English**, helping students and IT professionals strengthen their technical skills and prepare for interviews.
 
-### 🔗 Connect & Learn With Me
-* ▶️ **YouTube:** [TeluguSQLGuy (@TeluguSQLGuy)](https://youtube.com) — Video tutorials, query traps, and interview prep
-* 💼 **LinkedIn:** [TeluguSQLGuy on LinkedIn](https://linkedin.com) — Daily SQL tips, carousels, and updates *(update slug if different)*
-* 📝 **Blog:** [TeluguSQLGuy Blog](https://blogspot.com) — Written notes, syntax guides, and practice datasets *(update URL if different)*
-* 📸 **Instagram:** [@telugusqlguy](https://instagram.com) — Bite-sized SQL reels and quick concepts
+## 🔗 Connect With Me
 
----
+- ▶️ [YouTube](https://www.youtube.com/@TeluguSQLGuy)
+- 💼 [LinkedIn](https://www.linkedin.com/company/telugusqlguy/)
+- 📝 [Blog](https://telugusqlguy.blogspot.com/)
+- 📸 [Instagram](https://www.instagram.com/telugusqlguy/)
 
-### 📂 What You'll Find Here
-* **[LeetCode SQL Solutions](https://github.com):** Clean, well-explained SQL queries and logic breakdowns for LeetCode database problems.
-* **SQL Interview Traps:** Real-world edge cases (`NULL` handling, `COUNT(*)` vs `COUNT(col)`, `JOIN` duplicates, and window function nuances).
-* **Snowflake & Data Engineering:** Architecture basics, performance tuning, and cloud data warehouse concepts explained in simple Telugu + English.
+## 📚 What You'll Find Here
 
----
+- **LeetCode SQL:** Solutions and step-by-step explanations.
+- **SQL Interview Prep:** Practical problems, tricky concepts, and query patterns.
+- **StrataScratch:** Real-world SQL challenges and solutions.
+- **Snowflake:** SQL, architecture, and performance optimization.
+- **Data Engineering:** Concepts, tools, and practical examples.
 
-### 🛠️ Tech Stack & Topics Covered
-![SQL](https://shields.io)
-![Snowflake](https://shields.io)
-![Databricks](https://shields.io)
-![Data Engineering](https://shields.io)
+## 🛠️ Technologies
+
+`SQL` · `Oracle` · `Snowflake` · `dbt` · `Python` · `PySpark` · `Databricks` · `Azure`
 
 ---
 
-### 💡 How to Use This Repository
-1. Browse the folders or linked repositories for problem statements and SQL scripts.
-2. Watch the matching video explanation on [YouTube](https://youtube.com) for a step-by-step table walkthrough.
-3. ⭐ **Star this repository** to stay updated whenever new interview questions and Snowflake scripts are added!
+⭐ If you find this repository useful, consider giving it a star!
+
+**Happy SQLing!**
