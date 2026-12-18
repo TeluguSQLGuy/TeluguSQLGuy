@@ -1,36 +1,33 @@
-# TeluguSQLGuy Website — MVP
+# Hi there, I'm TeluguSQLGuy (తెలుగుSQLGuy) 👋
 
-A responsive, static website for TeluguSQLGuy. Built with HTML, CSS and vanilla JavaScript so it can be hosted directly on GitHub Pages without a build step.
+Welcome to the official GitHub hub for **TeluguSQLGuy**! I create practical, easy-to-understand tutorials on **SQL, Snowflake, and Data Engineering in Telugu** to help students and IT professionals crack technical interviews.
 
-## Preview locally
+---
 
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
+### 🔗 Connect & Learn With Me
+* ▶️ **YouTube:** [TeluguSQLGuy (@TeluguSQLGuy)](https://youtube.com) — Video tutorials, query traps, and interview prep
+* 💼 **LinkedIn:** [TeluguSQLGuy on LinkedIn](https://linkedin.com) — Daily SQL tips, carousels, and updates *(update slug if different)*
+* 📝 **Blog:** [TeluguSQLGuy Blog](https://blogspot.com) — Written notes, syntax guides, and practice datasets *(update URL if different)*
+* 📸 **Instagram:** [@telugusqlguy](https://instagram.com) — Bite-sized SQL reels and quick concepts
 
-For a local development server, you can use the VS Code Live Server extension.
+---
 
-## Publish with GitHub Pages
+### 📂 What You'll Find Here
+* **[LeetCode SQL Solutions](https://github.com):** Clean, well-explained SQL queries and logic breakdowns for LeetCode database problems.
+* **SQL Interview Traps:** Real-world edge cases (`NULL` handling, `COUNT(*)` vs `COUNT(col)`, `JOIN` duplicates, and window function nuances).
+* **Snowflake & Data Engineering:** Architecture basics, performance tuning, and cloud data warehouse concepts explained in simple Telugu + English.
 
-1. Create a public repository named **`TeluguSQLGuy.github.io`** under the `TeluguSQLGuy` GitHub account.
-2. Upload `index.html`, `styles.css`, `script.js`, and this `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then Save.
-6. After deployment, visit **https://telugusqlguy.github.io/**.
+---
 
-## Customize
+### 🛠️ Tech Stack & Topics Covered
+![SQL](https://shields.io)
+![Snowflake](https://shields.io)
+![Databricks](https://shields.io)
+![Data Engineering](https://shields.io)
 
-- Update lesson titles and direct YouTube URLs in `index.html`.
-- Add new learning paths by duplicating an `<article class="path-card">` block.
-- Change colors and layout in `styles.css` under `:root`.
-- Update channel and GitHub links if they change.
+---
 
-## Current MVP scope
-
-- Responsive homepage
-- SQL, Snowflake, DBT and Data Engineering learning paths
-- Latest lessons section
-- About and social links
-- Mobile navigation
-
-The lesson cards currently link to the channel or course playlist. Replace them with individual video URLs as you publish content.
+### 💡 How to Use This Repository
+1. Browse the folders or linked repositories for problem statements and SQL scripts.
+2. Watch the matching video explanation on [YouTube](https://youtube.com) for a step-by-step table walkthrough.
+3. ⭐ **Star this repository** to stay updated whenever new interview questions and Snowflake scripts are added!
